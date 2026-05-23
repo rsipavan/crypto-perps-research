@@ -1,5 +1,25 @@
 # crypto-perps-research
 
+## TL;DR (for a reviewer with 30 seconds)
+
+A disciplined, **public-data** search for a tradeable edge in crypto perpetual futures —
+across **funding/basis**, **structural breaks**, and **order-flow microstructure** (down to
+the L1 passive book). Every apparent edge is put through three pre-committed kill-tests:
+
+> **① don't-pool** &nbsp;·&nbsp; **② fresh-coin / time-OOS** &nbsp;·&nbsp; **③ no-lookahead, cost-aware execution**
+
+**Verdict:** at the 1m–4h horizon these perps are **directionally near-efficient**. The one
+asymmetry that survives the first two tests — *against-trend sweeps continue* — generalizes in
+sign to never-trained coins but shrinks to **breakeven net of maker cost**. No null was buried;
+no in-sample number was promoted to a "strategy."
+
+**Why a reviewer should care:** this is exactly the screening signal builder-first crypto-quant
+JDs ask for — slippage/funding-aware backtests, walk-forward + fresh-coin OOS, microstructure
+reasoning, clean reproducible Python — applied with the judgment to **kill its own ideas**. The
+repo is the kill-process, not a pitch. → jump to [**Project bottom line**](#project-bottom-line).
+
+---
+
 A research artifact: does a **funding-rate / basis edge** exist on crypto perpetual
 futures, and does it survive honest, look-ahead-free, cost-aware validation?
 
